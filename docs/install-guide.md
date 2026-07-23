@@ -146,8 +146,8 @@ ChatGPT 已就绪
 
 ## Windows Server
 
-Windows Server 没有 `winget` 并不是唯一问题。官方 ChatGPT Windows 桌面应用本身不
-面向 Windows Server：
+Windows Server 没有 `winget` 并不是唯一问题。OpenAI 当前公布的 Windows 应用要求没有
+把 Windows Server 列为支持环境，本助手也不支持 Windows Server：
 
 - Desktop Experience：助手改为打开 `https://chatgpt.com/` 官方网页版；
 - Server Core：不支持此图形助手；
@@ -225,5 +225,6 @@ Windows 设置 → 应用 → 已安装的应用 → ChatGPT → 卸载
 不要发送密码、验证码、Cookie、API Key、聊天记录或其他登录凭据。
 
 - 侠狼 GPT：<https://plusdingyue.com>
-- ChatGPT Windows 官方说明：
-  <https://learn.chatgpt.com/docs/windows/windows-app>
+- OpenAI 官方下载页：<https://chatgpt.com/download/>
+- OpenAI 的 ChatGPT Windows 使用说明：
+  <https://help.openai.com/en/articles/9982051-using-the-chatgpt-windows-app>
