@@ -1,0 +1,82 @@
+name: 安装问题反馈
+description: 反馈环境检测、下载、微软安装窗口或 ChatGPT 启动问题
+title: "[安装问题] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请不要填写密码、验证码、Cookie、API Key、Token 或聊天记录。
+
+  - type: input
+    id: version
+    attributes:
+      label: 安装助手版本
+      description: 例如 v0.2.0-preview.9
+    validations:
+      required: true
+
+  - type: input
+    id: windows
+    attributes:
+      label: Windows 版本与 Build
+      description: 可以运行 winver 查看
+      placeholder: Windows 11，Build 26100
+    validations:
+      required: true
+
+  - type: dropdown
+    id: architecture
+    attributes:
+      label: 处理器架构
+      options:
+        - x64（Intel / AMD 64 位）
+        - ARM64
+        - 不确定
+    validations:
+      required: true
+
+  - type: dropdown
+    id: stage
+    attributes:
+      label: 问题发生在哪一步
+      options:
+        - 打不开安装助手
+        - 环境检测
+        - 获取微软安装器
+        - 微软安装窗口
+        - 安装完成后的检测
+        - 打开 ChatGPT
+        - Windows Server 网页版
+        - 其他
+    validations:
+      required: true
+
+  - type: input
+    id: error-code
+    attributes:
+      label: 错误编号
+      description: 没有错误编号时填写“无”
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 操作步骤与实际结果
+      description: 请按顺序描述点击了什么、看到了什么
+    validations:
+      required: true
+
+  - type: input
+    id: sha256
+    attributes:
+      label: EXE SHA-256
+      description: 用于确认测试的是哪个文件；不知道时可以留空
+
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 隐私确认
+      options:
+        - label: 我确认没有在反馈中填写密码、验证码、Cookie、API Key 或其他登录凭据
+          required: true

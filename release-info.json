@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0-preview.9",
+  "published": false,
+  "runtime": "win-x64",
+  "archive": {
+    "file": "XialangGPT-ChatGPT-Windows-Installer-v0.2.0-preview.9-win-x64.zip",
+    "sizeBytes": 46193915,
+    "sha256": "80054adbecf687b07a9d6293ad22779eaab43be3db622d27918409c2d3dd3a8b"
+  },
+  "executable": {
+    "file": "XialangGPT-ChatGPT-Windows-Installer-v0.2.0-preview.9-win-x64.exe",
+    "sizeBytes": 51821958,
+    "sha256": "b089088b4cfe55b0d634a7e3bc83515925ff448581871026f9cee9f0d5173bf2",
+    "authenticode": "NotSigned"
+  },
+  "downloadLinks": {
+    "githubRelease": null,
+    "baiduPan": null,
+    "baiduExtractCode": null
+  }
+}
