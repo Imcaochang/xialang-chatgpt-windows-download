@@ -46,9 +46,10 @@ OpenAI 官方下载页直接提供 **Windows** 下载按钮。点击后会获取
 
 <!-- DOWNLOAD_LINKS_START -->
 
-下载链接正在准备中，请暂时不要从聊天群、陌生网盘或第三方网站下载同名程序。
+请只使用下面列出的下载入口，不要从聊天群、陌生网盘或第三方网站下载同名程序。
 
-- GitHub Release：待创建公开仓库和首个 Release 后补充
+- GitHub Release：[下载 `v0.2.0-preview.9` Windows x64 ZIP](https://github.com/Imcaochang/xialang-chatgpt-windows-download/releases/download/v0.2.0-preview.9/XialangGPT-ChatGPT-Windows-Installer-v0.2.0-preview.9-win-x64.zip)
+- 版本说明：[查看 GitHub Release 页面](https://github.com/Imcaochang/xialang-chatgpt-windows-download/releases/tag/v0.2.0-preview.9)
 - 百度网盘：等待提供链接
 - 提取码：等待提供
 

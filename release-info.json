@@ -1,6 +1,6 @@
 {
   "version": "0.2.0-preview.9",
-  "published": false,
+  "published": true,
   "runtime": "win-x64",
   "archive": {
     "file": "XialangGPT-ChatGPT-Windows-Installer-v0.2.0-preview.9-win-x64.zip",
@@ -14,7 +14,7 @@
     "authenticode": "NotSigned"
   },
   "downloadLinks": {
-    "githubRelease": null,
+    "githubRelease": "https://github.com/Imcaochang/xialang-chatgpt-windows-download/releases/tag/v0.2.0-preview.9",
     "baiduPan": null,
     "baiduExtractCode": null
   }
