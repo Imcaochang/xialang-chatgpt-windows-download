@@ -20,6 +20,11 @@ OpenAI 下载页所指向的微软 Web Installer。
 
 [查看版本说明和 SHA-256](https://github.com/Imcaochang/chatgpt-windows-download-guide/releases/tag/v0.2.0-preview.9)
 
+GitHub 下载较慢时，可使用 **[百度网盘备用下载](https://pan.baidu.com/s/1oRe41lHFK9cNMelCuf-jiA?pwd=612d)**，
+提取码：`612d`。
+
+从百度网盘下载后，请确认文件名和下方 SHA-256 与 GitHub Release 公布的信息一致。
+
 <!-- DOWNLOAD_LINKS_END -->
 
 1. 下载 ZIP，并完整解压。
