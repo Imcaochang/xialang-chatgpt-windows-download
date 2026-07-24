@@ -1,140 +1,118 @@
-# ChatGPT Windows 下载与安装｜Microsoft Store 打不开解决方法
+# ChatGPT Windows 下载｜Microsoft Store（微软商店）打不开的安装方法
 
-Microsoft Store 打不开、下载失败，或者不熟悉命令行？这里集中提供 **OpenAI 官方
-Windows 下载入口、Microsoft WinGet 安装命令和侠狼 GPT 图形安装助手**。选择下面任意
-一种方式即可。
+Microsoft Store（微软应用商店）打不开、下载失败，或者不知道怎么使用命令行？直接
+下载下面的侠狼 GPT 安装助手，解压后双击运行即可。
 
-> 制作与来源：图形安装助手由侠狼 GPT 制作；ChatGPT 由 OpenAI 提供，应用本体通过微软
-> 分发服务安装。
-
-## 选择安装方式
-
-### 方式一：侠狼 GPT 图形安装助手（推荐新手）
-
-不需要输入命令。助手会检查 Windows 环境、识别电脑是否已经安装 ChatGPT，并调用当前
-OpenAI 下载页所指向的微软 Web Installer。
+## 直接下载
 
 <!-- DOWNLOAD_LINKS_START -->
 
-**[下载 v0.2.0-preview.9｜Windows x64 ZIP](https://github.com/Imcaochang/chatgpt-windows-download-guide/releases/download/v0.2.0-preview.9/XialangGPT-ChatGPT-Windows-Installer-v0.2.0-preview.9-win-x64.zip)**
+### 百度网盘（国内网络推荐）
 
-[查看版本说明和 SHA-256](https://github.com/Imcaochang/chatgpt-windows-download-guide/releases/tag/v0.2.0-preview.9)
+**[点击打开百度网盘下载](https://pan.baidu.com/s/1oRe41lHFK9cNMelCuf-jiA?pwd=612d)**
 
-GitHub 下载较慢时，可使用 **[百度网盘备用下载](https://pan.baidu.com/s/1oRe41lHFK9cNMelCuf-jiA?pwd=612d)**，
-提取码：`612d`。
+提取码：`612d`
 
-从百度网盘下载后，请确认文件名和下方 SHA-256 与 GitHub Release 公布的信息一致。
+### GitHub 备用下载
+
+**[点击下载 Windows x64 ZIP](https://github.com/Imcaochang/chatgpt-windows-download-guide/releases/download/v0.2.0-preview.9/XialangGPT-ChatGPT-Windows-Installer-v0.2.0-preview.9-win-x64.zip)**
 
 <!-- DOWNLOAD_LINKS_END -->
 
-1. 下载 ZIP，并完整解压。
-2. 双击其中的 EXE。
-3. 点击“开始安装”，再按微软窗口提示完成安装。
+GitHub 下载较慢时，直接使用百度网盘即可。
 
-如果已经安装 ChatGPT，助手会显示当前版本和“打开 ChatGPT”，不会重复安装。
+## 安装方法
+
+1. 下载 ZIP 压缩包。
+2. 右键 ZIP，选择“全部解压”。
+3. 打开解压后的文件夹，双击里面的安装助手 EXE。
+4. 点击“开始安装”，再按微软窗口的提示完成安装。
+
+不需要提前安装 .NET、WinGet、PowerShell 7 或其他工具。
+
+如果电脑已经安装 ChatGPT，助手会自动识别并显示“打开 ChatGPT”，不会重复安装。
 
 ![侠狼 GPT · ChatGPT Windows 安装助手](assets/main-window.png)
 
-### 方式二：OpenAI 官方 Windows 下载
+## Windows 弹出安全提示怎么办
 
-- **[打开 OpenAI 官方下载页](https://chatgpt.com/download/)**，点击 **Windows**。
-- **[直接打开微软 Web Installer](https://get.microsoft.com/installer/download/9PLM9XGG6VKS?cid=website_cta_psi)**。
-- [查看 Microsoft Store 中的 ChatGPT](https://apps.microsoft.com/detail/9PLM9XGG6VKS?hl=zh-CN&gl=CN)。
+当前预览版还没有发布者代码签名，因此第一次打开时，Windows 可能显示“Windows 已保护
+你的电脑”或“未知发布者”。
 
-OpenAI 当前下载页的主 Windows 按钮指向微软商品 `9PLM9XGG6VKS`。下载到的是微软联网
-安装引导程序，不是完整离线安装包。
+如果文件是从本页的百度网盘或 GitHub 下载，并且文件名以
+`XialangGPT-ChatGPT-Windows-Installer` 开头，可以点击“更多信息”查看应用名称，再自行
+选择“仍要运行”。不要关闭 Windows Defender。
 
-### 方式三：使用 WinGet 安装当前 ChatGPT
+## 支持哪些电脑
 
-电脑已有 `winget` 时，在 PowerShell 或 Windows 终端复制运行：
+- 推荐：Windows 11，Intel 或 AMD 64 位电脑。
+- 可以使用：Windows 10 64 位，Build 19041 或更高。
+- 暂不支持：Windows ARM64、32 位 Windows。
+- 不支持：Windows Server；请改用 [ChatGPT 网页版](https://chatgpt.com/)。
+
+不知道自己的电脑类型时，可以先运行助手，它会自动检查。
+
+## 常见问题
+
+### 为什么安装时还会打开一个微软窗口？
+
+这是正常的。侠狼助手负责检查电脑并打开微软安装程序，ChatGPT 的实际下载和安装由微软
+窗口完成。
+
+### 下载后看到好几个文件，应该打开哪个？
+
+先解压整个 ZIP，再双击文件名以
+`XialangGPT-ChatGPT-Windows-Installer` 开头、以 `.exe` 结尾的文件。
+
+### 安装完成后没有自动打开怎么办？
+
+在 Windows“开始”菜单搜索 `ChatGPT` 并打开；也可以重新打开助手，点击“重新检测”。
+
+### 会要求输入 ChatGPT 密码或验证码吗？
+
+不会。登录只会在 ChatGPT 应用或 `chatgpt.com` 中进行。不要把密码、验证码、Cookie
+或 API Key 发给任何人。
+
+<details>
+<summary><strong>其他安装方式：OpenAI 官方下载和 WinGet 命令</strong></summary>
+
+如果你熟悉 Windows，也可以不用侠狼助手：
+
+- [OpenAI 官方 ChatGPT 下载页](https://chatgpt.com/download/)
+- [微软 Web Installer](https://get.microsoft.com/installer/download/9PLM9XGG6VKS?cid=website_cta_psi)
+- [Microsoft Store 商品页](https://apps.microsoft.com/detail/9PLM9XGG6VKS?hl=zh-CN&gl=CN)
+
+电脑已有 WinGet 时，可以运行：
 
 ```powershell
 winget install --id 9PLM9XGG6VKS --source msstore --accept-package-agreements --accept-source-agreements
 ```
 
-这条命令按 Microsoft WinGet 的商店商品 ID 语法安装当前 ChatGPT，来源仍是
-`msstore`。可先运行 `winget --version` 检查电脑是否已有 WinGet。
+当前主 Windows 商品 ID 是 `9PLM9XGG6VKS`。OpenAI 帮助页中仍可看到的
+`9NT1R1C2HH7J` 对应 ChatGPT Classic，不要混用。
 
-> OpenAI Windows 帮助页目前仍列出 `9NT1R1C2HH7J`；OpenAI 当前下载页已将该商品标为
-> **ChatGPT Classic**。本页首页使用当前主 Windows 商品 `9PLM9XGG6VKS`，避免把两者
-> 混在一起。
+</details>
 
-## 应该选择哪一种
-
-| 你的情况 | 建议 |
-|---|---|
-| 不会命令行，希望自动检查环境 | 使用侠狼 GPT 图形助手 |
-| 只想使用 OpenAI 当前官方下载按钮 | 使用方式二 |
-| 已有 WinGet，习惯终端 | 使用方式三 |
-| Windows Server | 使用 [ChatGPT 网页版](https://chatgpt.com/) |
-
-三种 Windows 安装方式最终都使用微软分发服务，不会绕过企业策略、地区限制或系统要求。
-
-## 系统要求
-
-| 环境 | 说明 |
-|---|---|
-| Windows 11 x64 | 图形助手推荐环境 |
-| Windows 10 x64，Build 19041 或更高 | 图形助手当前支持范围 |
-| Windows ARM64 | OpenAI 应用支持；侠狼助手 ARM64 包暂未发布 |
-| Windows Server | 侠狼助手不支持，建议使用网页版 |
-| 32 位 Windows | 侠狼助手不支持 |
-
-OpenAI 帮助页当前公布的应用要求是 Windows 10 x64/ARM64、Build 17763 或更高；侠狼
-助手目前采用更保守的 x64 Build 19041 检查线。
-
-## SmartScreen 提示
-
-当前侠狼助手预览版尚未进行发布者代码签名，Windows 可能显示“未知发布者”或
-“Windows 已保护你的电脑”。
-
-运行前请确认：
-
-1. 文件来自本仓库的 GitHub Release；
-2. SHA-256 与下面公布的值完全一致；
-3. Windows Defender 扫描没有发现明确威胁。
-
-不要为了安装而关闭 Windows Defender。SHA-256 只能确认文件与本页发布版本一致，不能
-单独证明软件绝对安全。
-
-## 当前版本与校验
+<details>
+<summary><strong>版本与文件校验信息（普通用户可以忽略）</strong></summary>
 
 | 项目 | 内容 |
 |---|---|
 | 版本 | `v0.2.0-preview.9` |
 | 文件 | `XialangGPT-ChatGPT-Windows-Installer-v0.2.0-preview.9-win-x64.zip` |
-| 大小 | 46,193,915 字节（约 44.1 MB） |
+| 文件大小 | 46,193,915 字节（约 44.1 MB） |
 | ZIP SHA-256 | `80054adbecf687b07a9d6293ad22779eaab43be3db622d27918409c2d3dd3a8b` |
 | EXE SHA-256 | `b089088b4cfe55b0d634a7e3bc83515925ff448581871026f9cee9f0d5173bf2` |
-| 测试状态 | 已通过自动化测试和外部 Windows x64 电脑安装测试 |
 
-## 常见问题
+[查看 GitHub Release](https://github.com/Imcaochang/chatgpt-windows-download-guide/releases/tag/v0.2.0-preview.9)
 
-### 为什么还会打开微软窗口？
+</details>
 
-助手负责环境检测、获取微软 Web Installer 并验证微软数字签名；ChatGPT 本体的下载和
-安装进度由微软窗口负责。
+## 说明与反馈
 
-### 电脑已经安装 ChatGPT，为什么打不开？
+安装助手由侠狼 GPT 制作；ChatGPT 由 OpenAI 提供，应用本体通过微软分发服务安装。助手
+不会把 ChatGPT 重新打包进 EXE，也不会收集 ChatGPT 密码、验证码或聊天记录。
 
-在助手中点击“重新检测”。仍无法自动打开时，从 Windows“开始”菜单搜索 `ChatGPT`。
-
-### 没有 winget 怎么办？
-
-直接使用方式一或方式二，不需要先安装 WinGet。WinGet 也不是 Windows Server 的兼容性
-开关。
-
-### 这是 ChatGPT 官方离线安装包吗？
-
-不是。侠狼助手不包含或重新打包 ChatGPT；OpenAI 当前提供的 Windows 按钮也是联网的
-微软 Web Installer。
-
-## 安全与反馈
-
-- 助手不收集 ChatGPT 密码、验证码、Cookie、API Key 或聊天记录。
-- 登录只发生在 ChatGPT 应用或 `chatgpt.com`。
-- [完整安装说明](docs/install-guide.md)
+- [完整使用说明](docs/install-guide.md)
 - [反馈安装问题](https://github.com/Imcaochang/chatgpt-windows-download-guide/issues/new/choose)
-- [OpenAI 的 ChatGPT Windows 使用说明](https://help.openai.com/en/articles/9982051-using-the-chatgpt-windows-app)
-- [Microsoft WinGet install 文档](https://learn.microsoft.com/windows/package-manager/winget/install)
 - [侠狼 GPT](https://plusdingyue.com)
